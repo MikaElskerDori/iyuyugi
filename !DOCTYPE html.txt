@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebirth Island</title>
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      color: red;
+      margin-top: 40px;
+    }
+
+    p {
+      font-size: 20px;
+    }
+
+    img {
+      margin-top: 20px;
+      max-width: 90%;
+      border: 3px solid white;
+    }
+
+    .back {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: red;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .back:hover {
+      background-color: #0077a3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Rebirth Island</h1>
+
+  <p>Velkommen til Rebirth Island – her finner du info, våpen, strategier og mer!</p>
+
+  <img src="rebirth.jpg" alt="Rebirth Island">
+
+  <br><br>
+
+  <button class="back" onclick=Gooning mythology.html'">← Tilbake</button>
+
+</body>
+</html>

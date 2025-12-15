@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Call of Duty</title>
+  <style>
+    /* --- GENERELL STIL --- */
+    body {
+      margin: 0;
+      background-image: url('https://images.unsplash.com/photo-1616627561852-5f65d19d48d3?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      background-color: rgba(25, 25, 112, 0.9);
+      border-bottom: 3px solid black;
+      padding: 15px;
+      margin: 0;
+      font-size: 40px;
+    }
+
+    h2 {
+      color: lightgray;
+      margin-top: 10px;
+    }
+
+    /* --- KNAPPER --- */
+    .button {
+      border: none;
+      color: white;
+      padding: 15px 32px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      margin: 8px 4px;
+      transition-duration: 0.3s;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    .button1 {
+      background-color: #04AA6D;
+    }
+
+    .button1:hover {
+      background-color: #038d5a;
+    }
+
+    .button2 {
+      background-color: #008CBA;
+    }
+
+    .button2:hover {
+      background-color: #0077a3;
+    }
+
+    .button3 {
+      background-color: white;
+      color: black;
+      border: 2px solid #04AA6D;
+    }
+
+    .button3:hover {
+      background-color: #04AA6D;
+      color: white;
+    }
+
+    .button4 {
+      background-color: white;
+      color: black;
+      border: 2px solid #008CBA;
+    }
+
+    .button4:hover {
+      background-color: #008CBA;
+      color: white;
+    }
+
+    /* --- INNHOLD --- */
+    #content {
+      background-color: rgba(0, 0, 0, 0.7);
+      border-radius: 10px;
+      padding: 20px;
+      width: 80%;
+      max-width: 800px;
+      margin: 20px auto;
+      font-size: 18px;
+    }
+
+    img, iframe {
+      margin-top: 20px;
+      max-width: 90%;
+      height: auto;
+      border: 3px solid white;
+      border-radius: 8px;
+    }
+
+    /* --- RESPONSIV DESIGN --- */
+    @media (max-width: 600px) {
+      .button {
+        width: 100%;
+        margin: 6px 0;
+      }
+
+      iframe, img {
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Call of Duty</h1>
+  <h2>Velkommen, soldat 👊</h2>
+
+  <div>
+    <button class="button button1" onclick="showContent('rebirth')">Rebirth</button>
+    <button class="button button2" onclick="showContent('warzone')">Warzone</button>
+    <button class="button button3" onclick="showContent('guns')">Våpen</button>
+    <button class="button button4" onclick="showContent('map')">Kart</button>
+  </div>
+
+  <div id="content">
+    <p>Klikk på en knapp for å utforske Call of Duty-verdenen!</p>
+  </div>
+
+  <iframe width="560" height="315"
+    src="https://www.youtube.com/embed/6dk8Gny4R58?si=N5z0KHg96apfLV0M"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+
+  <script>
+    function showContent(section) {
+      let content = document.getElementById("content");
+
+      if (section === "rebirth") {
+        content.innerHTML = `
+          <h2>Rebirth Island</h2>
+          <p>Rebirth Island er tilbake! Et intenst, raskt kart med respawns og taktiske kamper. 
+          Perfekt for squads som liker fart og spenning.</p>
+          <img src="https://images.unsplash.com/photo-1612621132231-fb60dca7c1e9?auto=format&fit=crop&w=800&q=80" alt="Rebirth Island">
+        `;
+      } else if (section === "warzone") {
+        content.innerHTML = `
+          <h2>Warzone</h2>
+          <p>Warzone byr på store kart, realistiske våpen og strategiske kamper mot spillere fra hele verden.</p>
+          <img src="https://images.unsplash.com/photo-1611605698335-8b5d00a8d8e6?auto=format&fit=crop&w=800&q=80" alt="Warzone">
+        `;
+      } else if (section === "guns") {
+        content.innerHTML = `
+          <h2>Våpen</h2>
+          <p>Tilpass våpnene dine for maksimal presisjon og skade. 
+          Finn din perfekte kombinasjon av attachments og perks.</p>
+          <img src="https://images.unsplash.com/photo-1610276198568-eb6d0ff53e48?auto=format&fit=crop&w=800&q=80" alt="COD Våpen">
+        `;
+      } else if (section === "map") {
+        content.innerHTML = `
+          <h2>Kart</h2>
+          <p>Utforsk ikoniske kart fra hele Call of Duty-serien – fra Verdansk til Rebirth Island.</p>
+          <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80" alt="COD Kart">
+        `;
+      }
+    }
+  </script>
+
+</body>
+</html>
